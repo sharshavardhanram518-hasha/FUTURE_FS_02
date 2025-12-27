@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | My Online Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Login</h1>
+</header>
+
+<h2 class="page-title">Login to Continue</h2>
+
+<form style="max-width:400px; margin:30px auto;" onsubmit="loginUser(event)">
+  <input
+    type="email"
+    id="email"
+    placeholder="Email"
+    required
+    style="width:100%; padding:10px; margin-bottom:10px;"
+  >
+
+  <input
+    type="password"
+    id="password"
+    placeholder="Password"
+    required
+    style="width:100%; padding:10px; margin-bottom:10px;"
+  >
+
+  <button type="submit">Login</button>
+</form>
+
+<p style="text-align:center;">
+  Don’t have an account?
+  <a href="register.html" style="color:#ffd54f;">Register here</a>
+</p>
+
+<!-- Sprinkle background (optional, matches your site) -->
+<div id="sprinkles" class="sprinkles"></div>
+
+<script src="script.js"></script>
+<footer class="luxury-footer">
+  <p class="brand">MY ONLINE STORE</p>
+  <p class="tagline">Thank you for visiting our store</p>
+  <p class="copy">© 2025 My Online Store · All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

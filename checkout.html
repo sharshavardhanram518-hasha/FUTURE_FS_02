@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Checkout</h1>
+  <a href="cart.html">⬅ Back to Cart</a>
+  <div id="user-info"></div>
+
+</header>
+
+<h2 class="page-title">Checkout</h2>
+
+<form id="checkout-form" onsubmit="placeOrder(event)">
+  <input type="text" id="custName" placeholder="Full Name" required>
+  <input type="email" id="custEmail" placeholder="Email" required>
+  <input type="text" id="custPhone" placeholder="Phone Number" required>
+  <textarea id="custAddress" placeholder="Delivery Address" required></textarea>
+  <button type="submit">Place Order</button>
+</form>
+
+<!-- IMPORTANT -->
+<script src="script.js"></script>
+
+</body>
+</html>

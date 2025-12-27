@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome | My Online Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+  localStorage.removeItem("loggedInUser");
+</script>
+
+</head>
+<body>
+
+  <div style="
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+  ">
+
+    <h1 style="font-size:48px; margin-bottom:10px;">
+      Welcome to <span style="color:#ffd54f;">MY ONLINE STORE</span>
+    </h1>
+
+    <p style="font-size:18px; max-width:600px; margin-bottom:30px;">
+      Your one-stop destination for footwear, electronics, and bags.
+      Shop smart. Shop easy. Shop with confidence.
+    </p>
+
+    <a href="login.html">
+      <button style="width:220px; font-size:18px;">
+        Start Shopping
+      </button>
+    </a>
+
+  </div>
+
+  <!-- Optional sprinkle background -->
+  <div id="sprinkles" class="sprinkles"></div>
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+

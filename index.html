@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Online Store</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<div class="sprinkles" id="sprinkles"></div>
+
+
+
+<body>
+
+<header>
+  <h1>My Online Store</h1>
+  <a href="cart.html">🛒 View Cart</a>
+  <div id="user-info"></div>
+
+</header>
+<div style="text-align:center; margin:20px;">
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search products..."
+    onkeyup="filterProducts()"
+  >
+
+  <select id="categoryFilter" onchange="filterProducts()">
+    <option value="all">All Categories</option>
+    <option value="Footwear">Footwear</option>
+    <option value="Electronics">Electronics</option>
+    <option value="Bags">Bags</option>
+  </select>
+</div>
+
+
+<h2 class="page-title">Our Products</h2>
+
+<div class="products" id="product-list"></div>
+
+<script src="script.js"></script>
+<footer class="luxury-footer">
+  <p class="brand">MY ONLINE STORE</p>
+  <p class="tagline">Thank you for visiting our store</p>
+  <p class="copy">© 2025 My Online Store · All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
